@@ -29,17 +29,17 @@ I build practical, end-to-end software systems across web, mobile, and backend i
 
 ### Featured Projects
 
-#### [Kallos Distri](https://github.com/SouL-Dev-exe/kallos-distri) *(Private Repository)*
+#### [Kallos Distri](https://github.com/soula-dev/kallos-distri) *(Private Repository)*
 Multi-platform cosmetics distribution and field-sales management system spanning a backend API, web dashboard, and offline-first Android app.
 - **Stack:** Node.js, Express, TypeScript, Prisma, SQLite, React, Kotlin, Jetpack Compose, Room, MapLibre
 - **Highlights:** Offline-first sync queue with idempotency (`client_uuid`) and conflict handling, role-based access control, market visit tracking, order/invoice lifecycle, and PDF/Excel reporting.
 
-#### [FactureFlow](https://github.com/SouL-Dev-exe/Facture_Flow)
+#### [FactureFlow](https://github.com/soula-dev/Facture_Flow)
 Inventory, Point of Sale (POS), invoicing, supplier purchase orders, and loyalty management platform.
 - **Stack:** Next.js 14, TypeScript, Tailwind CSS, Zustand, Supabase (PostgreSQL), Prisma
 - **Highlights:** Keyboard-driven barcode POS, dynamic 19% TVA toggle, weighted-average cost revaluation on purchase orders, credit notes (*Avoir*), trilingual UI (EN/FR/AR with RTL), and A4 / 80mm thermal print layouts.
 
-#### [SpyRole (Undercover Word Game)](https://github.com/SouL-Dev-exe/imposter_project)
+#### [SpyRole (Undercover Word Game)](https://github.com/soula-dev/imposter_project)
 Mobile-first social deduction party game supporting both single-device Pass & Play and real-time multi-device rooms.
 - **Stack:** React 19, Vite, Tailwind CSS v4, Framer Motion, Zustand, Supabase Realtime
 - **Highlights:** QR code / room-code multiplayer lobbies, custom word pack editor with JSON import/export, sudden-death runoff voting, and Web Audio API sound effects.
