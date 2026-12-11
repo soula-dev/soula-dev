@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="./profile-banner.png" alt="SouLa — Software Developer Banner" width="100%" />
+
 # SouLa
 
 **Software Developer · Web & Android Applications · Full-Stack Systems**
